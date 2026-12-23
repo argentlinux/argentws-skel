@@ -9,3 +9,5 @@ shadeSortColumn=true
 
 [KDE]
 LookAndFeelPackage=io.argentlinux.argentmodern.light.desktop
+DefaultLightLookAndFeel=io.argentlinux.argentmodern.light.desktop
+DefaultDarkLookAndFeel=io.argentlinux.argentmodern.dark.desktop
